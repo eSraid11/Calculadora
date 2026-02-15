@@ -1,0 +1,17 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.calculadora2;
+import com.mycompany.core.Calculadora;
+
+/**
+ *
+ * @author AJSL
+ */
+public class Calculadora2 {
+
+    public static void main(String[] args) {
+        new Calculadora().iniciar();
+    }
+}
